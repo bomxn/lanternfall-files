@@ -1,0 +1,222 @@
+{
+  "formatVersion": 1,
+  "generatedAt": "2026-12-26T18:30:25.210Z",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "neoforge",
+    "version": "21.1.268"
+  },
+  "java": 21,
+  "strictDirs": [
+    "mods",
+    "config/fancymenu/customization"
+  ],
+  "files": [
+    {
+      "path": "config/fancymenu/assets/lanternfall_menu.png",
+      "size": 2243560,
+      "sha256": "93a7cff0a32629bbfcd16681950418592dcc72afb9364ce6e50e5eda006039b7"
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "size": 104,
+      "sha256": "86cb142b3871c42c3b63635dd496241a07a5ecf99650e624162f0712b87bf02f"
+    },
+    {
+      "path": "config/fancymenu/customization/title_screen_multiplayer_only.txt",
+      "size": 1584,
+      "sha256": "2429b9d8367846fdb86d251bf2a8f97322fdd9ddd9bc70ff643beabe408367d6"
+    },
+    {
+      "path": "config/fancymenu/options.txt",
+      "size": 84,
+      "sha256": "c64b53c1a5ce8a0816bce5abf7832f8be1db1ed7d7aebab71ba278e70b353faf"
+    },
+    {
+      "path": "config/iris.properties",
+      "size": 67,
+      "sha256": "ed616ccf8cb14e6dd4f9955a01e26efe5ace448076be72b5c3366308721feeb0",
+      "policy": "once"
+    },
+    {
+      "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
+      "size": 8578288,
+      "sha256": "8b882554cf10086398340fbdc741819ee72a801a3adce516c7f4768326a39526",
+      "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/8HHhJt6i/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/irons_spellbooks-1.21.1-3.16.4.jar",
+      "size": 13900016,
+      "sha256": "c4db1ace9dc8b7440e53186c1f481d967af23a936abbcca372f6317cd354f9fd",
+      "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar"
+    },
+    {
+      "path": "mods/irons_lib-1.21.1-2.5.0.jar",
+      "size": 515870,
+      "sha256": "72fb827ccca66cfb7e81298483e6aeb640bd63f79a44ac8a791bced9be5a1085",
+      "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/UhUo5Pkj/irons_lib-1.21.1-2.5.0.jar"
+    },
+    {
+      "path": "mods/player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "size": 203149,
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92",
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "size": 73375667,
+      "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875",
+      "url": "https://cdn.modrinth.com/data/46KJle7n/versions/PsPYpoCC/L_Ender%27s%20Cataclysm%201.21.1-3.33.jar"
+    },
+    {
+      "path": "mods/lionfishapi-3.1.jar",
+      "size": 91596,
+      "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6",
+      "url": "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+    },
+    {
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "size": 411934,
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/easy_npc_bundle-neoforge-1.21.1-7.22.2.jar",
+      "size": 25225,
+      "sha256": "acdd5de92e095a344b25f13ca8bfdddcc979ffac48bf229654bc3b2868331925",
+      "url": "https://cdn.modrinth.com/data/CgGEe1h3/versions/T75MtLkM/easy_npc_bundle-neoforge-1.21.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/easy_npc-neoforge-1.21.1-7.22.2.jar",
+      "size": 3184294,
+      "sha256": "b2205813baaf2ad654f000b63a0f599c057137793e486d963a50613f3ed5e7ff",
+      "url": "https://cdn.modrinth.com/data/Epm6R3P2/versions/a2kHLUMF/easy_npc-neoforge-1.21.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar",
+      "size": 1040869,
+      "sha256": "9af898417b0dbb766c533630a017fd42175c69e4fbf080cbc1b3ae3480ca5ee4",
+      "url": "https://cdn.modrinth.com/data/uTGjf7vA/versions/2dV9SxLU/easy_npc_config_ui-neoforge-1.21.1-7.22.2.jar"
+    },
+    {
+      "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "size": 7104181,
+      "sha256": "792672a26e6f301916d2e234ca90311a3d9bc4ca2681fb2e4b967b07a97f0554",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+      "size": 347845,
+      "sha256": "3c687ff594a02ea9b3231168e5c388ea1c4a382c7fd4bcfaee292281b30331c8",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar"
+    },
+    {
+      "path": "mods/Jade-1.21.1-NeoForge-15.11.0.jar",
+      "size": 738061,
+      "sha256": "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar"
+    },
+    {
+      "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "size": 639024,
+      "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+    },
+    {
+      "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
+      "size": 643128,
+      "sha256": "a2a6c96a5b56a1ab329a6dab1b1ae84eb73942df394201bb53f3904b061d153a",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-neoforge.jar",
+      "size": 121559,
+      "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar"
+    },
+    {
+      "path": "mods/mowziesmobs-1.21.1-1.8.2.jar",
+      "size": 36042925,
+      "sha256": "b8e7e39fb6430326de7fbb193db56588ee8bd04d0054527924fe588f37131e4f",
+      "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/xgAXTl17/mowziesmobs-1.21.1-1.8.2.jar"
+    },
+    {
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.28.jar",
+      "size": 4936883,
+      "sha256": "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar"
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "size": 2540723,
+      "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
+      "size": 1298426,
+      "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "size": 567666,
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "size": 368896,
+      "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/EJzmEPZV/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "size": 1526850,
+      "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
+    },
+    {
+      "path": "mods/particular-1.21.1-NeoForge-1.6.3.jar",
+      "size": 408066,
+      "sha256": "81b8c38e53eb22ac179eca1d4537009e80f51466e7bc17d12b7f62fff5359d0f",
+      "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/uxteaTuj/particular-1.21.1-NeoForge-1.6.3.jar"
+    },
+    {
+      "path": "mods/particlerain-4.0.5+1.21.1-neoforge.jar",
+      "size": 626924,
+      "sha256": "ca265f049e0ee3624c00afb7a2f7d673c2e2723c87f7751e0209512948e90b2a",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/fUkofi3G/particlerain-4.0.5%2B1.21.1-neoforge.jar"
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+      "size": 207659,
+      "sha256": "b3c3e6b55b0783eb3f7adeabdc87c44454bf86b849fb9c0e2062952702c86b14",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+    },
+    {
+      "path": "mods/frontiercore-0.78.0.jar",
+      "size": 117689736,
+      "sha256": "6ce8afbe15d4155a64662c54cb4e3d19b68889e53ad6b7a12f97151acae66643",
+      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.78.0/frontiercore-0.78.0.jar"
+    },
+    {
+      "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+      "size": 37876692,
+      "sha256": "4f700ca20bbdac4d715ad0070addec1e2b6b1da386f59eabd8f101ca414697b1",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
+    },
+    {
+      "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+      "size": 618842,
+      "sha256": "791c5538751dd3015ef3a2ce92d98719e1a28a48ebbd817b78506771256654cd",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
+    },
+    {
+      "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+      "size": 36096,
+      "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
+    }
+  ]
+}

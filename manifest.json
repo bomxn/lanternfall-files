@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-26T18:30:25.210Z",
+  "generatedAt": "2026-12-26T19:30:42.613Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -13,9 +13,9 @@
   ],
   "files": [
     {
-      "path": "config/fancymenu/assets/lanternfall_menu.png",
-      "size": 2243560,
-      "sha256": "93a7cff0a32629bbfcd16681950418592dcc72afb9364ce6e50e5eda006039b7"
+      "path": "config/fancymenu/assets/lanternfall_menu.apng",
+      "size": 6815207,
+      "sha256": "126cc24c038a057b71e38a3f3fa5c981ff08b09b48a802278c7c072be0c3e135"
     },
     {
       "path": "config/fancymenu/customizablemenus.txt",
@@ -24,8 +24,8 @@
     },
     {
       "path": "config/fancymenu/customization/title_screen_multiplayer_only.txt",
-      "size": 1584,
-      "sha256": "2429b9d8367846fdb86d251bf2a8f97322fdd9ddd9bc70ff643beabe408367d6"
+      "size": 1585,
+      "sha256": "079c77b6c88963a56719b2f84c96cfffe56b8fad50f952fd52e6d13880f6196a"
     },
     {
       "path": "config/fancymenu/options.txt",
@@ -217,6 +217,12 @@
       "size": 36096,
       "sha256": "6b973a4564703c531fc0eae09db08b07a38091e0a743c687b8d2049457e84871",
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
+    },
+    {
+      "path": "mods/frontiercore-client-1.0.0.jar",
+      "size": 2674,
+      "sha256": "f94635debd2283491be79102aa6f750a5eadf1cc6372f7f01a344d3ce2be09c7",
+      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.78.0/frontiercore-client-1.0.0.jar"
     }
   ]
 }

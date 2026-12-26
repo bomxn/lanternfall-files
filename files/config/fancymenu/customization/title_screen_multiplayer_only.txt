@@ -13,7 +13,7 @@ layout-meta {
 
 menu_background {
   background_type = image
-  image_path = [source:local]/config/fancymenu/assets/lanternfall_menu.png
+  image_path = [source:local]/config/fancymenu/assets/lanternfall_menu.apng
 }
 
 vanilla_button {

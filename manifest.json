@@ -195,10 +195,10 @@
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
     },
     {
-      "path": "mods/frontiercore-0.78.1.jar",
-      "size": 117690207,
-      "sha256": "2e328267f4908f822b311c27d2aa0440f4385e924a280c99afda58e229d398c3",
-      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.78.1/frontiercore-0.78.1.jar"
+      "path": "mods/frontiercore-0.80.0.jar",
+      "size": 151518510,
+      "sha256": "0e4f293cb2b5ee15bca16b84cb95da87a4ebdbfd18d44ea98df38fec01558b24",
+      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.80.0/frontiercore-0.80.0.jar"
     },
     {
       "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",

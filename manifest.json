@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-27T17:53:19.295Z",
+  "generatedAt": "2026-12-28T09:33:07.531Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -195,10 +195,10 @@
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
     },
     {
-      "path": "mods/frontiercore-0.82.1.jar",
-      "size": 152123937,
-      "sha256": "cac29fc2fab188f31ad8ed9b421fcc0b83946505253cc9db929685f6b5119244",
-      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.82.1/frontiercore-0.82.1.jar"
+      "path": "mods/frontiercore-0.85.0.jar",
+      "size": 160180636,
+      "sha256": "cf02958e6d1ed38592406f2b6552728f2dc465cc760bc4c5264488f50fd6ff27",
+      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.85.0/frontiercore-0.85.0.jar"
     },
     {
       "path": "mods/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",

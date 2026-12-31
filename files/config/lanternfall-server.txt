@@ -1,0 +1,2 @@
+# Address that PLAY and the Lanternfall entry use. Change it here when the server moves.
+26.249.102.212:25566

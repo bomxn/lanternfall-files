@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-29T03:17:27.704Z",
+  "generatedAt": "2026-12-31T09:33:18.449Z",
   "minecraft": "1.21.1",
   "loader": {
     "type": "neoforge",
@@ -37,6 +37,11 @@
       "size": 67,
       "sha256": "ed616ccf8cb14e6dd4f9955a01e26efe5ace448076be72b5c3366308721feeb0",
       "policy": "once"
+    },
+    {
+      "path": "config/lanternfall-server.txt",
+      "size": 110,
+      "sha256": "f9a32bdb88c1e0034a704f0ff2b761769f8b45adb41a9256a783cfd42feb17b2"
     },
     {
       "path": "mods/epic-fight-21.17.3.1-mc1.21.1-neoforge.jar",
@@ -219,10 +224,10 @@
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
     },
     {
-      "path": "mods/frontiercore-client-1.0.0.jar",
-      "size": 2674,
-      "sha256": "f94635debd2283491be79102aa6f750a5eadf1cc6372f7f01a344d3ce2be09c7",
-      "url": "https://github.com/bomxn/lanternfall-files/releases/download/mods-0.78.0/frontiercore-client-1.0.0.jar"
+      "path": "mods/frontiercore-client-1.1.0.jar",
+      "size": 6358,
+      "sha256": "47339d705a4e55b14232e9c00ad6431f5ad47808b239f73581272cfc2293a21b",
+      "url": "https://bomxn.github.io/lanternfall-files/files/mods/frontiercore-client-1.1.0.jar"
     }
   ]
 }
